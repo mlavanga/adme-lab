@@ -1,0 +1,13 @@
+name: adme
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - rdkit
+  - scikit-learn
+  - scipy
+  - pandas
+  - numpy
+  - skl2onnx
+  - onnx
+  - onnxruntime
+  - pytest
